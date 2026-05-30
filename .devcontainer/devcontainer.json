@@ -3,7 +3,7 @@
 {
 	"name": "Ubuntu",
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
-	"image": "mcr.microsoft.com/devcontainers/base:jammy",
+	"image": "mcr.microsoft.com/devcontainers/base:jammy@sha256:428445ce273df66846f992182e83c87144d0ec1e38ad43b17cf7b278daf488fa",
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},

@@ -37,8 +37,9 @@ if [ ${TARGET} == '' ]; then
     exit -2
 fi
 
-# Get the latest release URL using GitHub API
-LATEST_RELEASE_URL=$(curl -s https://api.github.com/repos/Venafi/vcert/releases/latest | grep "browser_download_url.*_${TARGET}.zip" | cut -d : -f 2,3 | tr -d \")
+# Get the release URL for pinned version v5.13.4
+VCERT_VERSION="v5.13.4"
+LATEST_RELEASE_URL=$(curl -s https://api.github.com/repos/Venafi/vcert/releases/tags/${VCERT_VERSION} | grep "browser_download_url.*_${TARGET}.zip" | cut -d : -f 2,3 | tr -d \")
 
 # Get just the zip file name
 VCERT_BASE_FILE=$(basename ${LATEST_RELEASE_URL})
